@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @jinxert
+- 👋 Hi, I’m Ra1n
 - 👀 I’m interested in coding obv
 - 🌱 I’m currently learning Python!!
 
